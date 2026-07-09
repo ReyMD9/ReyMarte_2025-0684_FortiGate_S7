@@ -1,9 +1,8 @@
 # Semana 7 - Configuración de FortiGate
 ## Topología de Seguridad Perimetral con FortiGate
 
-**Estudiante:** Rey Marte (Reymond Marte)
-**Matrícula:** 2025-0684
-**Institución:** Instituto Tecnológico de Las Américas (ITLA)
+**Autor:** Rey Marte (Reymond Marte)
+
 
 **Link del video:** https://youtu.be/tsicE5jpnoQ?si=ubdmjYGtw1wp_XQp
 
